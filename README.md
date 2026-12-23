@@ -10,7 +10,7 @@
 
 **دانشجوی پزشکی دانشگاه علوم پزشکی ارومیه** · **توسعه‌دهندهٔ پایتون و هوش مصنوعی**
 
-[رزومهٔ وب](https://arshiaeliasy.github.io/resume/) · [PDF](https://arshiaeliasy.github.io/resume/Arshia-Elyasi-CV.pdf) · [DOCX](https://arshiaeliasy.github.io/resume/Arshia-Elyasi-CV-FA.docx) · [ایمیل](mailto:arshiaelyasi2@gmail.com)
+[رزومهٔ وب](https://arshiaeliasy.github.io/resume/) · [PDF](https://arshiaeliasy.github.io/resume/Arshia-Elyasi-CV.pdf) · [DOCX](https://arshiaeliasy.github.io/resume/Arshia-Elyasi-CV-FA.docx) · [مدرک CS50x](https://arshiaeliasy.github.io/resume/CS50x.pdf) · [ایمیل](mailto:arshiaelyasi2@gmail.com)
 
 ---
 
@@ -31,12 +31,12 @@
 ## تحصیلات و دوره‌ها
 
 - **دکترای پزشکی** — دانشگاه علوم پزشکی ارومیه · در حال تحصیل
-- **CS50x دانشگاه هاروارد** — مقدمه‌ای بر علوم کامپیوتر؛ ۱۰ تمرین و یک پروژهٔ پایانی · [مشاهده و تأیید مدرک ↗](https://cs50.harvard.edu/certificates/47db6ae1-c90c-479f-ac80-2224866e0c38)
+- **CS50x دانشگاه هاروارد** — مقدمه‌ای بر علوم کامپیوتر؛ ۱۰ تمرین و یک پروژهٔ پایانی · [دانلود فایل مدرک ↗](https://arshiaeliasy.github.io/resume/CS50x.pdf) · [مشاهده و تأیید مدرک ↗](https://cs50.harvard.edu/certificates/47db6ae1-c90c-479f-ac80-2224866e0c38)
 - **دوره‌های CS50** — CS50 AI (هوش مصنوعی با پایتون) · CS50 Web (برنامه‌نویسی وب با پایتون و JavaScript) · CS50P (برنامه‌نویسی با پایتون)
 
 ## رزومه و ارتباط
 
-رزومهٔ کامل دو صفحه‌ای با جزئیات پروژه‌ها، مهارت‌ها و مدارک: [نسخهٔ وب](https://arshiaeliasy.github.io/resume/) · [PDF](https://arshiaeliasy.github.io/resume/Arshia-Elyasi-CV.pdf) · [DOCX](https://arshiaeliasy.github.io/resume/Arshia-Elyasi-CV-FA.docx)
+رزومهٔ کامل دو صفحه‌ای با جزئیات پروژه‌ها، مهارت‌ها و مدارک: [نسخهٔ وب](https://arshiaeliasy.github.io/resume/) · [PDF](https://arshiaeliasy.github.io/resume/Arshia-Elyasi-CV.pdf) · [DOCX](https://arshiaeliasy.github.io/resume/Arshia-Elyasi-CV-FA.docx) · [مدرک CS50x](https://arshiaeliasy.github.io/resume/CS50x.pdf)
 
 ایمیل: [arshiaelyasi2@gmail.com](mailto:arshiaelyasi2@gmail.com) · ارومیه، آذربایجان غربی
 
